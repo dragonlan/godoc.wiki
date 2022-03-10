@@ -45,7 +45,7 @@
     遍历方法
     for-range方法
     var arrDays = [...]int{0:100, 2:1, 1:2}
-    for index, value = range(arrDays){
+    for index, value := range arrDays{
        fmt.Println(index, value)
     }
 

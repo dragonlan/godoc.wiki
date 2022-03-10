@@ -49,4 +49,6 @@
        fmt.Println(index, value)
     }
 
- 5. 其他
+ 5. 切片
+    动态数组
+ 6. 其他
